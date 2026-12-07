@@ -1,2 +1,2 @@
-# Pandas-Data-Analysis-Practice
+# Data Science And Visualisation Lab 
 Python Pandas practice programs
